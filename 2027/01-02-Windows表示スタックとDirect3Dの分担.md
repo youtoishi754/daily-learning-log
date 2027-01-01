@@ -67,7 +67,9 @@ Direct3D 9では、`CreateDevice` と `D3DPRESENT_PARAMETERS.hDeviceWindow` に�
 
 表示構成をアプリから読む入口として、CCD APIの `GetDisplayConfigBufferSizes`、`QueryDisplayConfig`、`DisplayConfigGetDeviceInfo` を使うCサンプルを作成した。
 
-- [query-display-config.c](../samples/query-display-config.c)
+> **注意:** これはAPIの呼び出し方と構造体の使い方を理解するための**学習用サンプルコード**であり、実行や動作保証を目的としたものではない。Windows環境でのビルド・実行確認も行っていない。
+
+- [query-display-config.c（学習用サンプル）](../samples/query-display-config.c)
 
 このAPIで分かるのは、Windowsが管理している表示パスやモニター名などである。モニター内部で現在どの入力が選ばれているかまでは分からない。
 
